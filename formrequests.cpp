@@ -295,7 +295,7 @@ ModelReq::ModelReq(QWidget *parent) : DbTableModel("requests",parent)
     addColumn("id_cat",tr("Представительство"),Models::instance()->relKat);
     addColumn("comment",tr("Комментарий"));
     addColumn("tdnum",tr("Номер 1С"));
-    setSort(QString("%1.dat, %2.num").arg(name()).arg(name()));
+    setSort(QString("%2.num, %1.dat").arg(name()).arg(name()));
 }
 
 QVariant ModelReq::data(const QModelIndex &index, int role) const

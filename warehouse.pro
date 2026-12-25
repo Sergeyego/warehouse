@@ -213,5 +213,9 @@ DISTFILES += \
 
 macx:ICON = ico.icns
 
+macx {
+    QMAKE_POST_LINK += codesign --force --deep --sign - $${OUT_PWD}/$${TARGET}.app
+}
+
 RESOURCES += \
     res.qrc
